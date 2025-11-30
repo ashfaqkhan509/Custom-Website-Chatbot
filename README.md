@@ -31,8 +31,8 @@ It automatically **scrapes website content, creates embeddings**, and uses a **G
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/yourusername/chat-with-urls.git
-cd chat-with-urls
+git clone git@github.com:ashfaqkhan509/Custom-Website-Chatbot.git
+cd Website-Chatbot
 ```
 
 2. **Create a virtual environment**
@@ -109,6 +109,6 @@ chat-with-urls/
 ├─ app.py                   # Streamlit frontend
 ├─ chatbot_backend.py       # Backend RAG pipeline
 ├─ requirements.txt         # Python dependencies
-├─ .env                     # GROQ API key (not tracked in Git)
+├─ .env                     # GROQ API key
 ├─ README.md
 ```
